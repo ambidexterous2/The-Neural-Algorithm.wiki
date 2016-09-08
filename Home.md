@@ -9,6 +9,7 @@ every neuron and its dendrites. The defining program incorporates the basic feat
 outcomes common to significant neural activity as follows.
 
 Neural Basis.
+
 1. The algorithm expands its structure through control of each paired sensor to activator by
 duplicating its processes in response to persistent simultaneous activity, including its own.
 2. Learning is held by the current relationship of the extended structure to the variables.
