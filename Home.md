@@ -1,5 +1,4 @@
-28/07/2016 2:10 pm Page
-1
+
 Introduction & Index to the neural algorithm.
 Copyright 2016 assigned to Wikileaks.org
 The Defining Program is a neural based algorithm which automates the integration of system
