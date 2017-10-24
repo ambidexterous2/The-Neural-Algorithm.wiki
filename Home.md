@@ -1,9 +1,8 @@
 
-Introduction & Index to the neural algorithm.
-Copyright 2016 assigned to Wikileaks.org
+Introduction & Index to the neural algorithm.  
+
 The Defining Program is a neural based algorithm which automates the integration of system
 through-puts.
-(The full PDF, including the one page process map 'mini-map', is securely uploaded to wikileaks and hard copies archived with suitable institutions.)
 
 All neural activity runs on the basis of a single algorithm that is repeatedly encapsulated in
 every neuron and its dendrites. The defining program incorporates the basic features and
