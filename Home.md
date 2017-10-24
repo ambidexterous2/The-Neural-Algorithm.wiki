@@ -5,7 +5,7 @@ The Defining Program is a neural based algorithm which automates the integration
 through-puts.
 
 All neural activity runs on the basis of a single algorithm that is repeatedly encapsulated in
-every neuron and its dendrites. The defining program incorporates the basic features and
+every neurone and its dendrites. The defining program incorporates the basic features and
 outcomes common to significant neural activity as follows.
 
 Neural Basis.
@@ -21,7 +21,7 @@ duplicating its processes in response to persistent simultaneous activity, inclu
 
 The result is a self-adjusting and expanding nervous system that takes reflexes from sensors
 to activators and integrates their activities as unified behaviour over time.
-With the exception of broader hormonal influences, the physical differences between neuron
+With the exception of broader hormonal influences, the physical differences between neurone
 types are ignored as a likely reflection of the adjustment of their constants to the variations in
 recovery timings of their input originating sensors and any later requirement for joint
 integrations between them. The effect of the more generalized hormonal activities are
